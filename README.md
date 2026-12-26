@@ -41,4 +41,4 @@ Energia cinética inicial: 225,00 J
 4. Execute o método `main` e insira os valores solicitados no console.
 
 ## Autor
-Desenvolvido por **Adans** — [GitHub](https://github.com)
+Desenvolvido por **Ádanson Fernando** — [GitHub](https://github.com/Adanson2022)
