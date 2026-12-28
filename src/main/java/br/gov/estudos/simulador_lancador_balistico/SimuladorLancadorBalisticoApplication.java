@@ -13,7 +13,7 @@ public class SimuladorLancadorBalisticoApplication {
         final double MASSA = 2.0;
         
         String codigoTeste = sc.next();
-        double alturaPlataforma = sc.nextDouble()
+        double alturaPlataforma = sc.nextDouble();
         double velocidadeInicial = sc.nextDouble();
 
         double tempoQueda = Math.sqrt((2.0 * alturaPlataforma) / (GRAVIDADE));
