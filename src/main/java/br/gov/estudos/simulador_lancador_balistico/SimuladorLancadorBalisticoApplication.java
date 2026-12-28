@@ -9,8 +9,8 @@ public class SimuladorLancadorBalisticoApplication {
         Locale.setDefault(Locale.US);
         Scanner sc = new Scanner(System.in);
 
-        final GRAVIDADE = 9.81;
-        final MASSA = 2.0;
+        final double GRAVIDADE = 9.81;
+        final double MASSA = 2.0;
         
         String codigoTeste = sc.next();
         double alturaPlataforma = sc.nextDouble()
