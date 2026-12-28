@@ -6,7 +6,7 @@ Aplicação de console em Java para simular lançamentos horizontais a partir de
 O sistema recebe os dados de entrada via terminal e gera um relatório balístico contendo:
 - **Tempo de queda (t):** Calculado com base na altura da plataforma e na aceleração da gravidade (g = 9,81 m/s²).
 - **Alcance horizontal (A):** Distância percorrida no eixo horizontal até atingir o solo.
-- **Energia cinética inicial (\(E_c\)):** Energia associada ao movimento no instante do lançamento (considerando massa padrão de 2,0 kg).
+- **Energia cinética inicial (Ec):** Energia associada ao movimento no instante do lançamento (considerando massa padrão de 2,0 kg).
 
 ## Tecnologias Utilizadas
 - **Java**
@@ -34,7 +34,7 @@ Energia cinética inicial: 225,00 J
 ## Como Executar
 1. Clone este repositório:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/Adanson2022/simulador_lancador_balistico.git
    ```
 2. Abra o projeto no **IntelliJ IDEA** (ou outra IDE Java de sua preferência).
 3. Navegue até `src/main/java/br/gov/estudos/simulador_lancador_balistico/SimuladorLancadorBalisticoApplication.java`.
